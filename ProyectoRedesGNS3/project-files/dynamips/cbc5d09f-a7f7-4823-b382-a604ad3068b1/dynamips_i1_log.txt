@@ -1,0 +1,59 @@
+Jun 25 21:26:56.523 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jun 25 21:26:56.523 HYPERVISOR: Started on IP = localhost, TCP port = 53337.
+Jun 25 21:26:56.846 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 25 21:26:56.846 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips 
+Jun 25 21:26:56.865 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips
+Jun 25 21:26:56.865 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips\666c6da4-0eb6-48e7-8870-9bb27cef3e5c 
+Jun 25 21:26:56.865 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips\666c6da4-0eb6-48e7-8870-9bb27cef3e5c
+Jun 25 21:26:56.865 HYPERVISOR: exec_cmd: vm create R1-Nivel1 3 c3725 
+Jun 25 21:26:56.867 VM: VM R1-Nivel1 created.
+Jun 25 21:26:56.867 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1-Nivel1 5002 
+Jun 25 21:26:56.867 HYPERVISOR: exec_cmd: c3725 get_mac_addr R1-Nivel1 
+Jun 25 21:26:56.867 HYPERVISOR: exec_cmd: vm set_disk0 R1-Nivel1 0 
+Jun 25 21:26:56.869 HYPERVISOR: exec_cmd: vm set_exec_area R1-Nivel1 64 
+Jun 25 21:26:56.869 HYPERVISOR: exec_cmd: vm get_status R1-Nivel1 
+Jun 25 21:26:56.869 HYPERVISOR: exec_cmd: vm set_idle_pc R1-Nivel1 0x60c09aa0 
+Jun 25 21:26:56.869 HYPERVISOR: exec_cmd: vm set_ios R1-Nivel1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 25 21:26:56.869 HYPERVISOR: exec_cmd: c3725 set_mac_addr R1-Nivel1 c203.2c94.0000 
+Jun 25 21:26:56.869 HYPERVISOR: exec_cmd: vm set_nvram R1-Nivel1 256 
+Jun 25 21:26:58.711 HYPERVISOR: exec_cmd: nio create_udp udp-d22ea23d-76ea-42c2-a4ad-ba9ae6e1a669 10002 127.0.0.1 10003 
+Jun 25 21:26:58.961 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1-Nivel1 0 0 udp-d22ea23d-76ea-42c2-a4ad-ba9ae6e1a669 
+Jun 25 21:26:58.961 HYPERVISOR: exec_cmd: vm get_status R1-Nivel1 
+Jun 25 21:27:00.503 HYPERVISOR: exec_cmd: nio create_udp udp-680a44d4-d2b7-4eb5-a1dc-fdde41bf9768 10066 127.0.0.1 10067 
+Jun 25 21:27:00.508 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1-Nivel1 0 1 udp-680a44d4-d2b7-4eb5-a1dc-fdde41bf9768 
+Jun 25 21:27:00.508 HYPERVISOR: exec_cmd: vm get_status R1-Nivel1 
+Jun 25 21:27:25.009 HYPERVISOR: exec_cmd: vm set_ios R1-Nivel1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 25 21:27:30.808 HYPERVISOR: exec_cmd: vm set_ios R1-Nivel1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 25 21:32:14.927 HYPERVISOR: exec_cmd: vm set_ios R1-Nivel1 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 25 21:45:43.699 HYPERVISOR: exec_cmd: vm create Ghost 0 c3725 
+Jun 25 21:45:43.708 VM: VM Ghost created.
+Jun 25 21:45:43.708 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 25 21:45:43.728 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Jun 25 21:45:43.728 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Jun 25 21:45:43.728 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jun 25 21:45:43.728 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Jun 25 21:45:43.728 HYPERVISOR: exec_cmd: vm start Ghost 
+Jun 25 21:45:44.083 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jun 25 21:45:44.085 HYPERVISOR: exec_cmd: vm stop Ghost 
+Jun 25 21:45:44.206 VM: VM Ghost shutdown.
+Jun 25 21:45:44.206 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Jun 25 21:45:44.206 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Jun 25 21:45:44.206 VM: VM Ghost destroyed.
+Jun 25 21:45:44.206 HYPERVISOR: exec_cmd: vm set_ghost_status R1-Nivel1 2 
+Jun 25 21:45:44.206 HYPERVISOR: exec_cmd: vm set_ghost_file R1-Nivel1 C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-128.ghost 
+Jun 25 21:45:44.213 HYPERVISOR: exec_cmd: vm get_status R1-Nivel1 
+Jun 25 21:45:44.213 HYPERVISOR: exec_cmd: vm set_config R1-Nivel1 configs\i3_startup-config.cfg 
+Jun 25 21:45:44.213 HYPERVISOR: exec_cmd: vm start R1-Nivel1 
+Jun 25 21:46:14.516 HYPERVISOR: exec_cmd: vm extract_config R1-Nivel1 
+Jun 25 21:46:14.518 HYPERVISOR: exec_cmd: vm extract_config R1-Nivel1 
+Jun 25 21:53:07.545 HYPERVISOR: exec_cmd: vm get_status R1-Nivel1 
+Jun 25 21:53:07.548 HYPERVISOR: exec_cmd: vm stop R1-Nivel1 
+Jun 25 21:53:07.677 VM: VM R1-Nivel1 shutdown.
+Jun 25 21:53:07.679 HYPERVISOR: exec_cmd: vm extract_config R1-Nivel1 
+Jun 25 21:53:14.903 HYPERVISOR: exec_cmd: vm get_status R1-Nivel1 
+Jun 25 21:53:14.903 HYPERVISOR: exec_cmd: vm extract_config R1-Nivel1 
+Jun 25 21:53:14.907 HYPERVISOR: exec_cmd: vm delete R1-Nivel1 
+Jun 25 21:53:14.907 VM: VM R1-Nivel1 destroyed.
+Jun 25 21:53:14.907 HYPERVISOR: exec_cmd: hypervisor stop 
+Jun 25 21:53:15.333 HYPERVISOR: Stopped.
+Jun 25 21:53:15.333 GENERAL: reset done.

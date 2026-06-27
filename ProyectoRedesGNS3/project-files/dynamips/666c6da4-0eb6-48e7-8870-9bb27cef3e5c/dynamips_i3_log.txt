@@ -1,0 +1,27 @@
+Jun 26 19:01:44.648 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jun 26 19:01:44.648 HYPERVISOR: Started on IP = localhost, TCP port = 56947.
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips 
+Jun 26 19:01:45.152 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips\8cf7e89a-50cd-41e9-bf55-335572825d22 
+Jun 26 19:01:45.152 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips\8cf7e89a-50cd-41e9-bf55-335572825d22
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm create R3-Nivel3 2 c3725 
+Jun 26 19:01:45.152 VM: VM R3-Nivel3 created.
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3-Nivel3 5059 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: c3725 get_mac_addr R3-Nivel3 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm set_disk0 R3-Nivel3 0 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm set_exec_area R3-Nivel3 64 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm get_status R3-Nivel3 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm set_idle_pc R3-Nivel3 0x60c09aa0 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm set_ios R3-Nivel3 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: c3725 set_mac_addr R3-Nivel3 c202.1e2c.0000 
+Jun 26 19:01:45.152 HYPERVISOR: exec_cmd: vm set_nvram R3-Nivel3 256 
+Jun 26 19:01:47.709 HYPERVISOR: exec_cmd: nio create_udp udp-b3f9ec05-b4c6-4399-b2db-6a2202ef09c0 10010 127.0.0.1 10011 
+Jun 26 19:01:47.977 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3-Nivel3 0 1 udp-b3f9ec05-b4c6-4399-b2db-6a2202ef09c0 
+Jun 26 19:01:47.977 HYPERVISOR: exec_cmd: vm get_status R3-Nivel3 
+Jun 26 19:01:48.031 HYPERVISOR: exec_cmd: nio create_udp udp-cb4fd23a-19cf-4957-a997-bdd5fcddec38 10014 127.0.0.1 10015 
+Jun 26 19:01:48.045 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3-Nivel3 0 0 udp-cb4fd23a-19cf-4957-a997-bdd5fcddec38 
+Jun 26 19:01:48.045 HYPERVISOR: exec_cmd: vm get_status R3-Nivel3 
+Jun 26 19:05:51.229 HYPERVISOR: exec_cmd: vm get_status R3-Nivel3 
+Jun 26 19:05:51.229 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R3-Nivel3 0 0 
+Jun 26 19:05:51.234 HYPERVISOR: exec_cmd: nio delete udp-cb4fd23a-19cf-4957-a997-bdd5fcddec38 

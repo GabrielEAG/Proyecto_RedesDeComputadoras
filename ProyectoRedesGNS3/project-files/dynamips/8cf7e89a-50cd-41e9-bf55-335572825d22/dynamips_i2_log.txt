@@ -1,0 +1,86 @@
+Jun 25 21:56:11.679 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jun 25 21:56:11.679 HYPERVISOR: Started on IP = localhost, TCP port = 57017.
+Jun 25 21:56:12.177 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 25 21:56:12.179 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips 
+Jun 25 21:56:12.179 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ProyectoRedes\project-files\dynamips
+Jun 25 21:56:12.179 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Jun 25 21:56:14.955 HYPERVISOR: exec_cmd: nio create_udp udp-02fd3049-a157-494f-a91e-88f33d41bd3a 10001 127.0.0.1 10000 
+Jun 25 21:56:14.964 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-02fd3049-a157-494f-a91e-88f33d41bd3a 
+Jun 25 21:56:14.977 HYPERVISOR: exec_cmd: ethsw set_dot1q_port Switch1 udp-02fd3049-a157-494f-a91e-88f33d41bd3a 1 
+Jun 25 21:56:15.006 HYPERVISOR: exec_cmd: nio create_udp udp-fd4971ee-e189-42b0-90c4-9ed76b5ac83f 10004 127.0.0.1 10005 
+Jun 25 21:56:15.006 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-fd4971ee-e189-42b0-90c4-9ed76b5ac83f 
+Jun 25 21:56:15.009 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-fd4971ee-e189-42b0-90c4-9ed76b5ac83f 120 
+Jun 25 21:56:15.037 HYPERVISOR: exec_cmd: nio create_udp udp-0c929beb-31ae-4ac1-a215-8e2b748176e6 10006 127.0.0.1 10007 
+Jun 25 21:56:15.037 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-0c929beb-31ae-4ac1-a215-8e2b748176e6 
+Jun 25 21:56:15.040 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-0c929beb-31ae-4ac1-a215-8e2b748176e6 120 
+Jun 25 21:56:15.072 HYPERVISOR: exec_cmd: nio create_udp udp-acd1ffd7-83ca-481f-a0d6-65996bd9335d 10008 127.0.0.1 10009 
+Jun 25 21:56:15.072 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-acd1ffd7-83ca-481f-a0d6-65996bd9335d 
+Jun 25 21:56:15.104 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-acd1ffd7-83ca-481f-a0d6-65996bd9335d 120 
+Jun 25 21:56:15.134 HYPERVISOR: exec_cmd: nio create_udp udp-d92d6ca6-fce4-4325-a5b9-ccf38bbda49e 10010 127.0.0.1 10011 
+Jun 25 21:56:15.134 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-d92d6ca6-fce4-4325-a5b9-ccf38bbda49e 
+Jun 25 21:56:15.135 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-d92d6ca6-fce4-4325-a5b9-ccf38bbda49e 120 
+Jun 25 21:56:15.159 HYPERVISOR: exec_cmd: nio create_udp udp-76edeb0e-ba72-49b4-a0ce-ec0249cab897 10012 127.0.0.1 10013 
+Jun 25 21:56:15.159 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-76edeb0e-ba72-49b4-a0ce-ec0249cab897 
+Jun 25 21:56:15.167 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-76edeb0e-ba72-49b4-a0ce-ec0249cab897 20 
+Jun 25 21:56:15.196 HYPERVISOR: exec_cmd: nio create_udp udp-9fbef218-659c-40a9-b4b5-a8830f1efe26 10014 127.0.0.1 10015 
+Jun 25 21:56:15.197 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-9fbef218-659c-40a9-b4b5-a8830f1efe26 
+Jun 25 21:56:15.198 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-9fbef218-659c-40a9-b4b5-a8830f1efe26 20 
+Jun 25 21:56:15.226 HYPERVISOR: exec_cmd: nio create_udp udp-eb54cef4-eb4e-4b19-bca9-57a353df7ea1 10016 127.0.0.1 10017 
+Jun 25 21:56:15.226 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-eb54cef4-eb4e-4b19-bca9-57a353df7ea1 
+Jun 25 21:56:15.230 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-eb54cef4-eb4e-4b19-bca9-57a353df7ea1 20 
+Jun 25 21:56:15.261 HYPERVISOR: exec_cmd: nio create_udp udp-ec13e441-e48c-444f-b163-07cb61dfdab5 10018 127.0.0.1 10019 
+Jun 25 21:56:15.261 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-ec13e441-e48c-444f-b163-07cb61dfdab5 
+Jun 25 21:56:15.293 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-ec13e441-e48c-444f-b163-07cb61dfdab5 20 
+Jun 25 21:56:15.321 HYPERVISOR: exec_cmd: nio create_udp udp-612a8f61-af15-46b3-93bf-f2359a15df3a 10020 127.0.0.1 10021 
+Jun 25 21:56:15.321 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-612a8f61-af15-46b3-93bf-f2359a15df3a 
+Jun 25 21:56:15.326 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-612a8f61-af15-46b3-93bf-f2359a15df3a 30 
+Jun 25 21:56:15.356 HYPERVISOR: exec_cmd: nio create_udp udp-8cac07bf-104e-4eee-8384-eb6533c442a8 10022 127.0.0.1 10023 
+Jun 25 21:56:15.357 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-8cac07bf-104e-4eee-8384-eb6533c442a8 
+Jun 25 21:56:15.389 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-8cac07bf-104e-4eee-8384-eb6533c442a8 30 
+Jun 25 21:56:15.424 HYPERVISOR: exec_cmd: nio create_udp udp-9d4a07c1-c6a7-47fc-bfb4-e3ca89d834d9 10024 127.0.0.1 10025 
+Jun 25 21:56:15.424 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-9d4a07c1-c6a7-47fc-bfb4-e3ca89d834d9 
+Jun 25 21:56:15.453 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-9d4a07c1-c6a7-47fc-bfb4-e3ca89d834d9 30 
+Jun 25 21:56:15.485 HYPERVISOR: exec_cmd: nio create_udp udp-676121b1-48a5-42a4-a5c3-b9df7d789787 10026 127.0.0.1 10027 
+Jun 25 21:56:15.485 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-676121b1-48a5-42a4-a5c3-b9df7d789787 
+Jun 25 21:56:15.514 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-676121b1-48a5-42a4-a5c3-b9df7d789787 10 
+Jun 25 21:56:15.546 HYPERVISOR: exec_cmd: nio create_udp udp-84d3457a-fa8b-4410-baac-19bc92d88d4e 10028 127.0.0.1 10029 
+Jun 25 21:56:15.546 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-84d3457a-fa8b-4410-baac-19bc92d88d4e 
+Jun 25 21:56:15.578 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-84d3457a-fa8b-4410-baac-19bc92d88d4e 10 
+Jun 25 21:56:15.618 HYPERVISOR: exec_cmd: nio create_udp udp-9f5dc0fe-a27d-4b79-8487-95d89a99f619 10030 127.0.0.1 10031 
+Jun 25 21:56:15.618 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-9f5dc0fe-a27d-4b79-8487-95d89a99f619 
+Jun 25 21:56:15.641 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-9f5dc0fe-a27d-4b79-8487-95d89a99f619 10 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw rename Switch1 Switch1-Nivel1 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_dot1q_port Switch1-Nivel1 udp-02fd3049-a157-494f-a91e-88f33d41bd3a 1 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-fd4971ee-e189-42b0-90c4-9ed76b5ac83f 120 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-0c929beb-31ae-4ac1-a215-8e2b748176e6 120 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-acd1ffd7-83ca-481f-a0d6-65996bd9335d 120 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-d92d6ca6-fce4-4325-a5b9-ccf38bbda49e 120 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-76edeb0e-ba72-49b4-a0ce-ec0249cab897 20 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-9fbef218-659c-40a9-b4b5-a8830f1efe26 20 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-eb54cef4-eb4e-4b19-bca9-57a353df7ea1 20 
+Jun 25 21:56:44.794 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-ec13e441-e48c-444f-b163-07cb61dfdab5 20 
+Jun 25 21:56:44.804 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-612a8f61-af15-46b3-93bf-f2359a15df3a 30 
+Jun 25 21:56:44.804 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-8cac07bf-104e-4eee-8384-eb6533c442a8 30 
+Jun 25 21:56:44.804 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-9d4a07c1-c6a7-47fc-bfb4-e3ca89d834d9 30 
+Jun 25 21:56:44.804 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-676121b1-48a5-42a4-a5c3-b9df7d789787 10 
+Jun 25 21:56:44.804 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-84d3457a-fa8b-4410-baac-19bc92d88d4e 10 
+Jun 25 21:56:44.804 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-9f5dc0fe-a27d-4b79-8487-95d89a99f619 10 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_dot1q_port Switch1-Nivel1 udp-02fd3049-a157-494f-a91e-88f33d41bd3a 1 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-fd4971ee-e189-42b0-90c4-9ed76b5ac83f 120 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-0c929beb-31ae-4ac1-a215-8e2b748176e6 120 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-acd1ffd7-83ca-481f-a0d6-65996bd9335d 120 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-d92d6ca6-fce4-4325-a5b9-ccf38bbda49e 120 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-76edeb0e-ba72-49b4-a0ce-ec0249cab897 20 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-9fbef218-659c-40a9-b4b5-a8830f1efe26 20 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-eb54cef4-eb4e-4b19-bca9-57a353df7ea1 20 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-ec13e441-e48c-444f-b163-07cb61dfdab5 20 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-612a8f61-af15-46b3-93bf-f2359a15df3a 30 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-8cac07bf-104e-4eee-8384-eb6533c442a8 30 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-9d4a07c1-c6a7-47fc-bfb4-e3ca89d834d9 30 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-676121b1-48a5-42a4-a5c3-b9df7d789787 10 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-84d3457a-fa8b-4410-baac-19bc92d88d4e 10 
+Jun 25 21:56:44.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1-Nivel1 udp-9f5dc0fe-a27d-4b79-8487-95d89a99f619 10 
+Jun 25 21:57:25.952 HYPERVISOR: exec_cmd: ethsw delete Switch1-Nivel1 
+Jun 25 21:57:26.429 HYPERVISOR: exec_cmd: hypervisor stop 
+Jun 25 21:57:26.763 HYPERVISOR: Stopped.
+Jun 25 21:57:26.763 GENERAL: reset done.
